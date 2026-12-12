@@ -39,3 +39,9 @@ python3 package.py
 ```
 
 The script rebuilds and checks the ZIP-format `.skill` file. Include the updated source and package together in each release.
+
+## Licence and responsible use
+
+Released under the [MIT License](LICENSE). Keep the copyright and permission notices with copies or substantial portions of this work.
+
+Review proposed changes before running unfamiliar code or applying changes to live systems. Check the licences of any third-party material your agent finds. The MIT licence for this skill covers only this project.
